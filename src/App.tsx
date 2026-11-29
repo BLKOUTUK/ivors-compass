@@ -102,14 +102,14 @@ function AppRoutes() {
           <main className="flex-1 max-w-lg mx-auto w-full px-4 py-6">
             <LifeOfIvorPage />
           </main>
-          <footer className="border-t-2 border-gold/20 py-6 px-4">
+          <section aria-label="Supported by" className="border-t-2 border-gold/20 py-6 px-4">
             <div className="max-w-lg mx-auto text-center space-y-3">
               <p className="text-xs text-text-muted">A community-owned heritage project by <span className="text-blkout-red font-semibold">BLKOUT</span></p>
               <div className="flex items-center justify-center gap-4 text-[10px] text-text-muted/60">
                 <span>Croydon Council</span><span>&mdash;</span><span>National Lottery Heritage Fund</span>
               </div>
             </div>
-          </footer>
+          </section>
         </div>
       } />
       <Route path="/feedback" element={<FeedbackPage />} />

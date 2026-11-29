@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { compassCodesRemaining, logAnalytics } from '../lib/supabase'
 
-const EVENT_DATE = 'SUN 12 APR · 3–6PM · STANLEY ARTS · SOUTH NORWOOD'
 
 export default function LandingPage() {
   const [remaining, setRemaining] = useState<number | null>(null)
@@ -392,18 +391,11 @@ export default function LandingPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          EVENT + FUNDER FOOTER
+          FUNDER CREDIT (the shared BLKOUT footer follows from index.html)
           ═══════════════════════════════════════════════════════════════ */}
-      <footer className="bg-compass-black border-t-4 border-gold">
-        <div className="max-w-5xl mx-auto px-6 py-16">
-          <p className="text-gold text-[11px] font-semibold tracking-[0.3em] uppercase mb-3">
-            Launching at
-          </p>
-          <p className="font-sans font-black uppercase tracking-tight text-xl sm:text-2xl mb-10">
-            {EVENT_DATE}
-          </p>
-
-          <div className="flex flex-wrap items-center gap-6 text-text-muted text-[11px] tracking-[0.2em] uppercase border-t border-compass-border pt-8">
+      <section aria-label="Supported by" className="bg-compass-black border-t border-compass-border">
+        <div className="max-w-5xl mx-auto px-6 py-8">
+          <div className="flex flex-wrap items-center gap-6 text-text-muted text-[11px] tracking-[0.2em] uppercase">
             <span>Supported by</span>
             <span className="text-warm-white/80">Croydon Council</span>
             <span className="text-gold">—</span>
@@ -411,28 +403,8 @@ export default function LandingPage() {
               National Lottery Heritage Fund
             </span>
           </div>
-
-          <div className="mt-10 flex items-center gap-4">
-            <img
-              src="/images/blkout-logo.png"
-              alt="BLKOUT"
-              className="w-10 h-10 opacity-80"
-              style={{ filter: 'brightness(2)' }}
-            />
-            <div>
-              <p className="text-warm-white/90 text-sm font-semibold">
-                A BLKOUT project
-              </p>
-              <p className="text-text-muted text-[11px] tracking-widest uppercase">
-                Community-owned by Black queer men ·{' '}
-                <a href="https://blkoutuk.com" className="hover:text-gold">
-                  blkoutuk.com
-                </a>
-              </p>
-            </div>
-          </div>
         </div>
-      </footer>
+      </section>
     </div>
   )
 }

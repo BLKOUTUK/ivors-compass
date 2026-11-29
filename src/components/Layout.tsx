@@ -69,8 +69,8 @@ export default function Layout() {
         <Outlet />
       </main>
 
-      {/* Footer — gold border */}
-      <footer className="border-t-2 border-gold/20 py-6 px-4 pb-24" role="contentinfo">
+      {/* Funder credit — the shared BLKOUT footer follows from index.html */}
+      <section aria-label="Supported by" className="border-t-2 border-gold/20 py-6 px-4 pb-24">
         <div className="max-w-lg mx-auto text-center space-y-3">
           <p className="text-xs text-text-muted">
             A community-owned heritage project by{' '}
@@ -85,7 +85,7 @@ export default function Layout() {
             SCT 150 Small Heritage Grant &mdash; Making Shared Heritage Personal
           </p>
         </div>
-      </footer>
+      </section>
 
       {/* Bottom Navigation */}
       <BottomNav />
